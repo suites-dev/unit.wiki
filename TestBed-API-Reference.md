@@ -1,14 +1,3 @@
-## Table of Contents
-
-- [[#Usage Example]]
-- [[#TestBed API]]
-- [[#TestBedBuilder API]]
-- [[#MockOverride API]]
-- [[#Dependency References and Instance Access]]
-- [[#Deep Mocking]]
-- [[#Handling Multiple Injections]]
-- [[#Handling Undefined Values]]
-
 ## Usage Example
 
 Consider a simple example where you have a `UserService` class that relies on a `Database` service for data retrieval.
