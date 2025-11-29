@@ -15,7 +15,7 @@ If you're looking for **Suites documentation**, please visit:
 Browse the archived Automock documentation using the sidebar navigation, or start with:
 
 - [[Installation]] - Get started with Automock
-- [[API Reference and Examples]] - Complete API reference
+- [[TestBed-API-Reference-and-Examples]] - Complete API reference
 
 ## Migration
 
