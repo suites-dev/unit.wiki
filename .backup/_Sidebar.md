@@ -3,7 +3,6 @@
 ### Documentation
 
 - [[Installation]]
-- [[Examples]]
 - [[Motivation]]
 - [[Dependency-Injection]]
 
@@ -14,7 +13,7 @@
 
 ### API Reference
 
-- [[TestBed-API-Reference]]
+- [[API Reference and Examples]]
 
 ---
 
