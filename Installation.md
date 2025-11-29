@@ -1,5 +1,3 @@
-## Quick Install
-
 To fully integrate Automock into your testing and dependency injection frameworks, **you'll need to install two packages: the Automock package for your chosen testing framework and the corresponding DI framework adapter.**
 
 For **Jest**:
