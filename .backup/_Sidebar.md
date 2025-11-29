@@ -1,7 +1,5 @@
 ## Automock Documentation Archive
 
-**[[Home]]**
-
 ### Documentation
 
 - [[Installation]]
