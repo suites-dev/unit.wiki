@@ -1,12 +1,13 @@
-## Automock Documentation Archive
+## Automock Documentation
 
-**[[Home]]**
-
-### Documentation
+### Getting Started
 
 - [[Installation]]
 - [[Examples]]
 - [[Motivation]]
+
+### Core Concepts
+
 - [[Dependency-Injection]]
 
 ### Adapters
@@ -20,6 +21,4 @@
 
 ---
 
-### Migration
-
-**[Migrate to Suites](https://suites.dev/docs/overview/migrating-from-automock/)**
+**[Migrate to Suites →](https://suites.dev/docs/overview/migrating-from-automock/)**
