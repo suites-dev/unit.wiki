@@ -1,11 +1,5 @@
 # Identifiers & Injection Tokens
 
----
-**🗄️ ARCHIVE NOTICE**: This documentation is for the deprecated Automock library. Automock was transformed into [Suites](https://suites.dev) in 2025. This content is preserved for historical reference and to assist users migrating from Automock.
-
-For current documentation, please visit [suites.dev](https://suites.dev).
-
----
 
 Throughout the Automock documentation, you'll encounter references to identifiers, guiding you on how to use them effectively in different contexts.
 

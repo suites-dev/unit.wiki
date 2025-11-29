@@ -1,11 +1,5 @@
 # TestBed API Reference
 
----
-**🗄️ ARCHIVE NOTICE**: This documentation is for the deprecated Automock library. Automock was transformed into [Suites](https://suites.dev) in 2025. This content is preserved for historical reference and to assist users migrating from Automock.
-
-For current documentation, please visit [suites.dev](https://suites.dev).
-
----
 
 ## Table of Contents
 

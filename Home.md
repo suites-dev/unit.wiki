@@ -1,11 +1,5 @@
 # Introduction
 
----
-**🗄️ ARCHIVE NOTICE**: This documentation is for the deprecated Automock library. Automock was transformed into [Suites](https://suites.dev) in 2025. This content is preserved for historical reference and to assist users migrating from Automock.
-
-For current documentation, please visit [suites.dev](https://suites.dev).
-
----
 
 **Automock optimizes the unit testing process within dependency injection frameworks by providing a virtual, isolated environment and automated mock generation, enabling developers to create efficient test suites and enhance their overall testing experience.**
 
