@@ -1,6 +1,3 @@
-# Dependency Injection and Automock
-
-
 ## The Challenge of Testing with Traditional DI
 
 Dependency injection is a technique that improves the testability and modularity of classes by having an object or function receive other objects that it needs rather than creating them internally. The goal of dependency injection is to create loosely coupled programs by separating the concerns of creating and using objects. Traditional DI techniques, however, can present a number of difficulties when conducting unit testing:

@@ -1,6 +1,3 @@
-# TestBed API Reference
-
-
 ## Table of Contents
 
 - [[#Usage Example]]

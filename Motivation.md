@@ -1,6 +1,3 @@
-# Motivation
-
-
 ## Why?
 
 The idea behind Automock is that unit testing in modern software development can be greatly enhanced. We realized that when working with dependency injection frameworks, developers frequently encounter issues when using conventional testing techniques. These difficulties include the time-consuming task of manually configuring stubs and mocks, guaranteeing type safety, and preserving test isolation. Automock seeks to solve these issues by developing a tool that automates the mocking process, streamlines test setup, and improves test efficiency and reliability. **This will hopefully free up developers to write more solid test suites without worrying as much about the finer points of test configurations, leading to better code and faster development cycles.**

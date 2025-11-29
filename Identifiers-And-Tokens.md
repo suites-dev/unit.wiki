@@ -1,6 +1,3 @@
-# Identifiers & Injection Tokens
-
-
 Throughout the Automock documentation, you'll encounter references to identifiers, guiding you on how to use them effectively in different contexts.
 
 In Dependency Injection (DI), identifiers play a pivotal role in determining how dependencies are provided and resolved. This guide delves into the nuances of identifiers, shedding light on their significance and varied implementations across DI frameworks.

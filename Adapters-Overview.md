@@ -1,6 +1,3 @@
-# Adapters Overview
-
-
 ## Adapters: Bridging Frameworks and Dependency Injection
 
 Automock's core strength lies in its consistent logic and approach to automating mock object creation. However, the diverse landscape of Dependency Injection frameworks, each with its unique intricacies, presents a challenge. To address this, Automock introduces the concept of "Adapters."

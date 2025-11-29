@@ -1,6 +1,3 @@
-# Introduction
-
-
 **Automock optimizes the unit testing process within dependency injection frameworks by providing a virtual, isolated environment and automated mock generation, enabling developers to create efficient test suites and enhance their overall testing experience.**
 
 ## Automock and Unit Testing
